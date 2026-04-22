@@ -1,0 +1,123 @@
+html{
+
+    scroll-behavior:smooth;
+    
+ }
+    
+    body{
+    
+    margin: 0;
+    
+    padding: 0;
+    
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+    }
+    
+    nav{
+    
+    width:100%;
+    
+    background-color: rgb(22, 10, 12);
+    
+    overflow: hidden;
+    
+    position: fixed;
+    
+    top:0;
+    
+    }
+    ul{
+    
+        padding: 0;
+        
+        margin: 0;
+        
+        list-style:none;
+    
+        
+        }
+        
+        li{
+        
+        float:left;
+        
+        }
+        a{
+            padding: 20px;
+            
+            width: 100px;
+            
+            display: block;
+            
+            color: beige;
+            
+            
+            font-weight: bold;
+            
+            }
+            #Section1{
+            
+           height: 750px;
+            
+            background: rgb(238, 148, 88);
+            
+            display: inline-block;
+            
+            width: 100%;
+            
+            }
+            
+            #Section2{
+            
+            height: 750px;
+            
+            background: rgb(231, 7, 7);
+            
+            display: inline-block;
+            
+            width: 100%;
+            
+            }
+            
+            #Section3{
+            
+                height: 750px;
+            
+            background: rgb(10, 206, 236);
+            
+            display: inline-block;
+            
+            width: 100%;
+            
+            }
+            #Section4{
+            
+                height: 750px;
+            
+            background: rgb(195, 223, 14);
+            
+            display: inline-block;
+            
+            width: 100%;
+            
+            }
+            
+            #Section5{
+            
+            height: 750px;
+            
+            background: rgb(18, 164, 52);
+            
+            display: inline-block;
+            
+            width: 100%;
+            
+            }
+            h2{
+            margin: 100px;
+            
+            text-align: center;
+            
+            padding: 0;
+            }

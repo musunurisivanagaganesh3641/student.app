@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dynamic Profile Card</title>
+
+<style>
+
+body{
+font-family: Arial;
+background: linear-gradient(120deg,#201801,#661903);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:15px;
+width:300px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+input{
+width:90%;
+padding:8px;
+margin:6px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#d4216c;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:10px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#460517;
+}
+
+#name{
+color:#ff4f81;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2 id="title">Student Profile</h2>
+
+<h3 id="name">Your Name</h3>
+
+<p class="details">Course: Not Updated</p>
+<p class="details">City: Not Updated</p>
+
+<input type="text" id="username" placeholder="Enter Name">
+<input type="text" id="course" placeholder="Enter Course">
+<input type="text" id="city" placeholder="Enter City">
+
+<button onclick="updateProfile()">Update Profile</button>
+
+</div>
+
+
+
+</body>
+<script>
+
+    function updateProfile(){
+    
+    // using getElementById
+    let name=document.getElementById("username").value;
+    
+    // using querySelector
+    let course=document.querySelector("#course").value;
+    
+    // using getElementsByClassName
+    let details=document.getElementsByClassName("details");
+    
+    // update dynamically
+    document.getElementById("name").innerHTML=name;
+    
+    details[0].innerHTML="Course: "+course;
+    details[1].innerHTML="City: "+document.getElementById("city").value;
+    
+    // using getElementById for title
+    document.getElementById("title").innerHTML="Profile Updated Successfully ";
+    
+    }
+    
+    </script>
+</html>
